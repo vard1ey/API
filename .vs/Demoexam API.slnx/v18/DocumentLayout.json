@@ -1,0 +1,418 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VS repos\\Demoexam API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\models\\dtos\\creategoodiedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:models\\dtos\\creategoodiedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\models\\dtos\\createmaintenancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:models\\dtos\\createmaintenancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\models\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:models\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\models\\dtos\\createsaledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:models\\dtos\\createsaledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\models\\dtos\\createvendingmachinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:models\\dtos\\createvendingmachinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\models\\dtos\\goodiedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:models\\dtos\\goodiedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\models\\dtos\\maintenancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:models\\dtos\\maintenancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\models\\dtos\\vendingmachinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:models\\dtos\\vendingmachinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\models\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:models\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\models\\dtos\\saledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:models\\dtos\\saledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\models\\entities\\vendingmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:models\\entities\\vendingmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\models\\entities\\goodie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:models\\entities\\goodie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\controllers\\goodiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:controllers\\goodiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\controllers\\vendingmachinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:controllers\\vendingmachinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\controllers\\maintenancescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:controllers\\maintenancescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\demoexam api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:demoexam api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\models\\entities\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:models\\entities\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|d:\\vs repos\\demoexam api\\models\\entities\\maintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BD30E77-3110-E80D-EC30-F11C8589F9F8}|Demoexam API.csproj|solutionrelative:models\\entities\\maintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GoodieDto.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\GoodieDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\GoodieDto.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\GoodieDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\GoodieDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T10:22:13.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateVendingMachineDto.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\CreateVendingMachineDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\CreateVendingMachineDto.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\CreateVendingMachineDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\CreateVendingMachineDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T10:18:31.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateUserDto.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\CreateUserDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\CreateUserDto.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\CreateUserDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\CreateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T10:24:14.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateSaleDto.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\CreateSaleDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\CreateSaleDto.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\CreateSaleDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\CreateSaleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T10:23:47.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateMaintenanceDto.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\CreateMaintenanceDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\CreateMaintenanceDto.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\CreateMaintenanceDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\CreateMaintenanceDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T10:25:23.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateGoodieDto.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\CreateGoodieDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\CreateGoodieDto.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\CreateGoodieDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\CreateGoodieDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T10:22:24.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MaintenanceDto.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\MaintenanceDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\MaintenanceDto.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\MaintenanceDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\MaintenanceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T10:25:02.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VendingMachineDto.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\VendingMachineDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\VendingMachineDto.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\VendingMachineDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\VendingMachineDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA+wAoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T10:17:20.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\UserDto.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T10:24:03.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SaleDto.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\SaleDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\SaleDto.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Models\\DTOs\\SaleDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\SaleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T10:22:37.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VendingMachine.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Models\\Entities\\VendingMachine.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\VendingMachine.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Models\\Entities\\VendingMachine.cs",
+              "RelativeToolTip": "Models\\Entities\\VendingMachine.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T09:21:20.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Goodie.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Models\\Entities\\Goodie.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Goodie.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Models\\Entities\\Goodie.cs",
+              "RelativeToolTip": "Models\\Entities\\Goodie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T09:31:30.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GoodiesController.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Controllers\\GoodiesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\GoodiesController.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Controllers\\GoodiesController.cs",
+              "RelativeToolTip": "Controllers\\GoodiesController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAF8AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T11:14:40.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T11:36:22.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T09:59:18.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "VendingMachinesController.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Controllers\\VendingMachinesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VendingMachinesController.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Controllers\\VendingMachinesController.cs",
+              "RelativeToolTip": "Controllers\\VendingMachinesController.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAhwH8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T10:56:35.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SalesController.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Controllers\\SalesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SalesController.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Controllers\\SalesController.cs",
+              "RelativeToolTip": "Controllers\\SalesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T11:17:55.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Demoexam API.csproj",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Demoexam API.csproj",
+              "RelativeDocumentMoniker": "Demoexam API.csproj",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Demoexam API.csproj",
+              "RelativeToolTip": "Demoexam API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-23T21:08:36.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-25T13:28:44.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MaintenancesController.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Controllers\\MaintenancesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MaintenancesController.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Controllers\\MaintenancesController.cs",
+              "RelativeToolTip": "Controllers\\MaintenancesController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T11:22:40.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Controllers\\UsersController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T11:20:18.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Maintenance.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Models\\Entities\\Maintenance.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Maintenance.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Models\\Entities\\Maintenance.cs",
+              "RelativeToolTip": "Models\\Entities\\Maintenance.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T09:38:58.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Models\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\User.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Models\\Entities\\User.cs",
+              "RelativeToolTip": "Models\\Entities\\User.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T09:38:26.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Sale.cs",
+              "DocumentMoniker": "D:\\VS repos\\Demoexam API\\Models\\Entities\\Sale.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Sale.cs",
+              "ToolTip": "D:\\VS repos\\Demoexam API\\Models\\Entities\\Sale.cs",
+              "RelativeToolTip": "Models\\Entities\\Sale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T09:37:12.951Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+D:\VS repos\Demoexam API\bin\Debug\net10.0\appsettings.Development.json
+D:\VS repos\Demoexam API\bin\Debug\net10.0\appsettings.json
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Demoexam API.staticwebassets.endpoints.json
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Demoexam API.exe
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Demoexam API.deps.json
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Demoexam API.runtimeconfig.json
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Demoexam API.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Demoexam API.pdb
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\VS repos\Demoexam API\obj\Debug\net10.0\Demoexam API.csproj.AssemblyReference.cache
+D:\VS repos\Demoexam API\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\VS repos\Demoexam API\obj\Debug\net10.0\Demoexam API.GeneratedMSBuildEditorConfig.editorconfig
+D:\VS repos\Demoexam API\obj\Debug\net10.0\Demoexam API.AssemblyInfoInputs.cache
+D:\VS repos\Demoexam API\obj\Debug\net10.0\Demoexam API.AssemblyInfo.cs
+D:\VS repos\Demoexam API\obj\Debug\net10.0\Demoexam API.csproj.CoreCompileInputs.cache
+D:\VS repos\Demoexam API\obj\Debug\net10.0\Demoexam API.MvcApplicationPartsAssemblyInfo.cs
+D:\VS repos\Demoexam API\obj\Debug\net10.0\Demoexam API.MvcApplicationPartsAssemblyInfo.cache
+D:\VS repos\Demoexam API\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\VS repos\Demoexam API\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\VS repos\Demoexam API\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\VS repos\Demoexam API\obj\Debug\net10.0\scopedcss\bundle\Demoexam API.styles.css
+D:\VS repos\Demoexam API\obj\Debug\net10.0\staticwebassets.build.json
+D:\VS repos\Demoexam API\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\VS repos\Demoexam API\obj\Debug\net10.0\staticwebassets.development.json
+D:\VS repos\Demoexam API\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\VS repos\Demoexam API\obj\Debug\net10.0\swae.build.ex.cache
+D:\VS repos\Demoexam API\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\VS repos\Demoexam API\obj\Debug\net10.0\Demoexam.C97C3E5A.Up2Date
+D:\VS repos\Demoexam API\obj\Debug\net10.0\Demoexam API.dll
+D:\VS repos\Demoexam API\obj\Debug\net10.0\refint\Demoexam API.dll
+D:\VS repos\Demoexam API\obj\Debug\net10.0\Demoexam API.pdb
+D:\VS repos\Demoexam API\obj\Debug\net10.0\Demoexam API.genruntimeconfig.cache
+D:\VS repos\Demoexam API\obj\Debug\net10.0\ref\Demoexam API.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\BCrypt.Net-Next.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Humanizer.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Npgsql.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\System.CodeDom.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\VS repos\Demoexam API\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\appsettings.Development.json
+D:\Задание\Demoexam API\bin\Debug\net10.0\appsettings.json
+D:\Задание\Demoexam API\bin\Debug\net10.0\Demoexam API.staticwebassets.endpoints.json
+D:\Задание\Demoexam API\bin\Debug\net10.0\Demoexam API.exe
+D:\Задание\Demoexam API\bin\Debug\net10.0\Demoexam API.deps.json
+D:\Задание\Demoexam API\bin\Debug\net10.0\Demoexam API.runtimeconfig.json
+D:\Задание\Demoexam API\bin\Debug\net10.0\Demoexam API.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Demoexam API.pdb
+D:\Задание\Demoexam API\bin\Debug\net10.0\BCrypt.Net-Next.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Humanizer.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Npgsql.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\System.CodeDom.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Задание\Demoexam API\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Задание\Demoexam API\obj\Debug\net10.0\Demoexam API.csproj.AssemblyReference.cache
+D:\Задание\Demoexam API\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Задание\Demoexam API\obj\Debug\net10.0\Demoexam API.GeneratedMSBuildEditorConfig.editorconfig
+D:\Задание\Demoexam API\obj\Debug\net10.0\Demoexam API.AssemblyInfoInputs.cache
+D:\Задание\Demoexam API\obj\Debug\net10.0\Demoexam API.AssemblyInfo.cs
+D:\Задание\Demoexam API\obj\Debug\net10.0\Demoexam API.csproj.CoreCompileInputs.cache
+D:\Задание\Demoexam API\obj\Debug\net10.0\Demoexam API.MvcApplicationPartsAssemblyInfo.cs
+D:\Задание\Demoexam API\obj\Debug\net10.0\Demoexam API.MvcApplicationPartsAssemblyInfo.cache
+D:\Задание\Demoexam API\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\Задание\Demoexam API\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\Задание\Demoexam API\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\Задание\Demoexam API\obj\Debug\net10.0\scopedcss\bundle\Demoexam API.styles.css
+D:\Задание\Demoexam API\obj\Debug\net10.0\staticwebassets.build.json
+D:\Задание\Demoexam API\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\Задание\Demoexam API\obj\Debug\net10.0\staticwebassets.development.json
+D:\Задание\Demoexam API\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\Задание\Demoexam API\obj\Debug\net10.0\swae.build.ex.cache
+D:\Задание\Demoexam API\obj\Debug\net10.0\Demoexam.C97C3E5A.Up2Date
+D:\Задание\Demoexam API\obj\Debug\net10.0\Demoexam API.dll
+D:\Задание\Demoexam API\obj\Debug\net10.0\refint\Demoexam API.dll
+D:\Задание\Demoexam API\obj\Debug\net10.0\Demoexam API.pdb
+D:\Задание\Demoexam API\obj\Debug\net10.0\Demoexam API.genruntimeconfig.cache
+D:\Задание\Demoexam API\obj\Debug\net10.0\ref\Demoexam API.dll
